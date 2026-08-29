@@ -17,7 +17,7 @@ export default function Home() {
               button='Get started'
               firstWord='Project'
               secondWord='Managment'
-              text='Images, videos, PDFs and audio files are supported. Create math expressions and diagrams directly from the app. Take photos with the mobile app and save them to a note.'
+              text='Test - Images, videos, PDFs and audio files are supported. Create math expressions and diagrams directly from the app. Take photos with the mobile app and save them to a note.'
               orentation={true}
             />
             <FeatureGroup
